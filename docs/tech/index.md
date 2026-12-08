@@ -7,13 +7,21 @@
 ## 软件工程基础
 
 - [幂等：从数学到可靠 API](idempotency.md)
+- [API 设计规范](api.md)
+- [Gartner 曲线：理解技术预期变化的一种模型](Gartner.md)
 
 ## 框架比较
 
 - [前端框架对比](frontend.md)
+- [后端框架对比](backend.md)
 - [Web 原生开发路线与选型](native-web.md)
 - [Lit 框架简介与跨框架组件设计](lit.md)
 - [跨平台框架比较](跨平台框架比较.md)
+
+## 数据与存储
+
+- [数据库技术对比](database.md)
+- [SQL 标准](SQL.md)
 
 ## 基础设施
 
@@ -21,13 +29,21 @@
 - [容器技术演进：从进程隔离到微虚拟机与 WebAssembly](containers.md)
 - [云服务对比](cloud.md)
 - [开发工具链对比](devtools.md)
+- [可信发布（Trusted Publishing）：基于 OIDC 的软件包发布与跨平台对比](trusted-publishing.md)
 - [手机 IPv6 服务器](手机IPv6服务器.md)
+
+## 网络与代理
+
+- [翻墙协议的演进](翻墙协议.md)
+- [翻墙客户端](desktop.md)
+- [Clash / Mihomo 客户端指南](Clash.md)
 
 ## 界面设计
 
 - [谷歌、微软、苹果的设计语言](ui.md)
 - [现代设计语言与设计体系](design-systems.md)
 - [Web Components 组件库分类与选型](web-components-libraries.md)
+- [色彩系统](color.md)
 
 ## 命令与工具速查
 

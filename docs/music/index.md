@@ -1,4 +1,10 @@
-# Music
+# 音乐
+
+## 笔记
+
+- [钢琴指法](finger.md)
+
+## 乐理与课程
 
 [英皇乐理考级线上模拟考试系统 Piano Abrsm](https://www.pianoabrsm.com/)
 
